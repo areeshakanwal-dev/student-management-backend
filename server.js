@@ -65,9 +65,6 @@ dotenv.config();
 // Connect to database
 connectDB();
 
-module.exports = app;
-
-
 const app = express();
 
 // Middleware
@@ -117,5 +114,5 @@ app.listen(PORT, () => {
 });
 
 
-
-
+// Export app 
+module.exports = app;
