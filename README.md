@@ -163,8 +163,7 @@ git push origin main
 ```markdown
 ## 🚀 Deployment
 
-### Deploy to Vercel
-
+### Deploy to Vercel.
 ```bash
 # Install Vercel CLI
 npm install -g vercel
